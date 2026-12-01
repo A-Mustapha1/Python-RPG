@@ -1,1 +1,1 @@
-#This will run the main game loop and handles player inputs
+#This will run the main game loop and handles player input

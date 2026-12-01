@@ -1,1 +1,1 @@
-# This will store rooms, descriptions, items, and exits using dictionary
+# This will store rooms, descriptions, items, and exits using dictionaries
