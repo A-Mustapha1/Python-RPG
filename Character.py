@@ -1,5 +1,7 @@
 # This will holds My Object-Oriented Player and Enemy classes
 import random
+import sys
+
 
 class Character:
     def __init__(self, name, hp, attack_power):
