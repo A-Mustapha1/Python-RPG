@@ -1,5 +1,5 @@
 # This will holds My Object-Oriented Player and Enemy classes
-import random#s
+import random
 
 
 class Character:
