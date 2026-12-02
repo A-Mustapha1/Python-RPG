@@ -3,10 +3,11 @@ import random
 
 
 class Character:
-    def __init__(self, name, hp, attack_power):
+    def __init__(self, name, hp, attack_power, inventory):
         self.name = name
         self.hp = hp
         self.attack_power = attack_power
+        self.inventory = inventory
 
     def is_alive(self):
         return self.hp > 0
