@@ -31,7 +31,7 @@ while True:
     else:
         print("You can't go that way!")
 
-    # Creating a win condition for the player
+    #Creating a win condition for the player
     if current_room == "Treasury":
         print("In the corner of your eye you spot the the glint of light reflexting of a key")
         Choice = input("Do you want to pick up the key? (yes/no): ").strip().lower()
